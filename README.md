@@ -16,7 +16,7 @@
 
 <p align="center">I make music-reactive visuals, voice orbs for AI agents and apps that run in your browser.</p>
 
-<p align="center"><samp><a href="https://creativematter.curiocave.org">Shop</a> · <a href="https://github.com/eunoiaexpressions/HIVE">HIVE</a> · <a href="https://github.com/eunoiaexpressions/ORBI">ORBI</a> · <a href="https://github.com/eunoiaexpressions/Vellure">Vellure</a> · <a href="https://www.patreon.com/c/jowynofficial/membership">Patreon</a></samp></p>
+<p align="center"><samp><a href="https://creativematter.curiocave.org">Shop</a> · <a href="https://github.com/eunoiaexpressions/HIVE">HIVE</a> · <a href="https://github.com/eunoiaexpressions/ORBI-Showcase">ORBI</a> · <a href="https://github.com/eunoiaexpressions/Vellure-Showcase">Vellure</a> · <a href="https://www.patreon.com/c/jowynofficial/membership">Patreon</a></samp></p>
 
 <p align="center">
   <picture>
@@ -72,7 +72,7 @@
     <img alt="HIVE: 18 creative and productivity apps that run in your browser." src=".github/brand/card-hive-dark.png" width="49%">
   </picture>
   </a>
-  <a href="https://github.com/eunoiaexpressions/ORBI">
+  <a href="https://github.com/eunoiaexpressions/ORBI-Showcase">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-orbi-dark.png">
     <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-orbi-light.png">
@@ -81,7 +81,7 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/eunoiaexpressions/Vellure">
+  <a href="https://github.com/eunoiaexpressions/Vellure-Showcase">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-vellure-dark.png">
     <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-vellure-light.png">
