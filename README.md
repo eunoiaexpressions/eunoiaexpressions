@@ -95,7 +95,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>HIVE is included with the <a href="https://www.patreon.com/c/jowynofficial/membership">$10 a month Patreon tier</a>. AI, Decoded: coming soon.</sub></p>
+<p align="center"><sub>HIVE is included with the <a href="https://www.patreon.com/c/jowynofficial/membership">$20 a month Patreon tier</a> (Golden Paws and up). AI, Decoded: coming soon.</sub></p>
 
 <p align="center">
   <picture>
