@@ -95,7 +95,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>HIVE is included with the <a href="https://www.patreon.com/c/jowynofficial/membership">$20 a month Patreon tier</a> (Golden Paws and up). AI, Decoded: coming soon.</sub></p>
+<p align="center"><sub>HIVE: one app, $20, one payment, yours for life. All 18 apps, $200, one payment, yours for life. <a href="https://www.patreon.com/c/jowynofficial/membership">Patreon</a>, $20 a month: online only, for as long as you're a member. AI, Decoded: coming soon.</sub></p>
 
 <p align="center">
   <picture>
