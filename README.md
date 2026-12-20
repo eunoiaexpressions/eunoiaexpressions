@@ -1,6 +1,6 @@
 <!--
   Profile text for eunoiaexpressions/eunoiaexpressions, 20 Dec 2026.
-  BEFORE PUBLISHING: the HIVE, ORBI and Vellure repositories must be public, or their links show a 404.
+  BEFORE PUBLISHING: the curiocave-hive, ORBI-Showcase and Vellure-Showcase page repositories must be public, or their links show a 404.
 -->
 
 <p align="center">
@@ -38,7 +38,7 @@ Visuals that react to music. Voice orbs that give an AI a face. A studio of 18 c
 | | What it is | Where |
 |---|---|---|
 | **Creative Matter** | My shop: 4K visualizers, stream packs, voices, orbs and apps | [Visit the shop](https://creativematter.curiocave.org) |
-| **HIVE** | A studio of 18 apps. Draw, cut, mix, write, lay out and plan. Open source | [See the apps](https://github.com/eunoiaexpressions/curiocave-hive) |
+| **HIVE** | A studio of 18 apps. Draw, cut, mix, write, lay out and plan. | [See the apps](https://github.com/eunoiaexpressions/curiocave-hive) |
 | **ORBI** | 31 voice orbs that idle, listen, think, get ready and speak | [Meet the orbs](https://github.com/eunoiaexpressions/ORBI-Showcase) |
 | **Vellure** | The engine behind my visuals. Music goes in, moving pictures come out | [See how it works](https://github.com/eunoiaexpressions/Vellure-Showcase) |
 | **AI Decoded** | A 118-page field guide to artificial intelligence in plain words | Coming soon |
