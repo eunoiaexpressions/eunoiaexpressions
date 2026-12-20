@@ -1,108 +1,110 @@
 <!--
-  Profile README for the public repository eunoiaexpressions/eunoiaexpressions (leather edition, 13 Dec 2026).
-  Images: .github/brand/ (PNG, dark and light). Card links point at repositories that must be public before this goes live:
-  HIVE (private today), ORBI and Vellure (not created yet). See NOTES.md.
+  Profile text for eunoiaexpressions/eunoiaexpressions, 20 Dec 2026.
+  BEFORE PUBLISHING: the HIVE, ORBI and Vellure repositories must be public, or their links show a 404.
 -->
 
 <p align="center">
-  <a href="https://creativematter.curiocave.org">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/header-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/header-light.png">
-    <img alt="Jowyn: music, generative visuals and creative tools. CurioCave.org. Shop: creativematter.curiocave.org. Gold on burgundy leather with gold stitching." src=".github/brand/header-dark.png" width="100%">
-  </picture>
-  </a>
+  <a href="https://curiocave.org"><picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset=".github/brand/banner-light.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/brand/banner-dark.webp">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/banner-moving-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/banner-moving-light.webp">
+    <img alt="Jowyn. Art that moves, and tools that make it. The CurioCave logo on burgundy leather beside a round glass with a moving visualizer, and the HIVE, ORBI and Vellure logos." src=".github/brand/banner-dark.webp" width="100%">
+  </picture></a>
 </p>
 
-<p align="center">I make music-reactive visuals, voice orbs for AI agents and apps that run in your browser.</p>
+# Hi, I'm Jowyn
 
-<p align="center"><samp><a href="https://creativematter.curiocave.org">Shop</a> · <a href="https://github.com/eunoiaexpressions/HIVE">HIVE</a> · <a href="https://github.com/eunoiaexpressions/ORBI-Showcase">ORBI</a> · <a href="https://github.com/eunoiaexpressions/Vellure-Showcase">Vellure</a> · <a href="https://www.patreon.com/c/jowynofficial/membership">Patreon</a></samp></p>
+**I make art that moves, and tools that make it.**
+
+Visuals that react to music. Voice orbs that give an AI a face. A studio of 18 creative apps. It all belongs to [CurioCave](https://curiocave.org), and the shop is called [Creative Matter](https://creativematter.curiocave.org).
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/divider-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/divider-light.png">
-    <img alt="Section divider: a gold stitched seam on burgundy leather." src=".github/brand/divider-dark.png" width="100%">
-  </picture>
+  <a href="https://creativematter.curiocave.org"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/three-visualizers-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/three-visualizers-light.webp">
+    <img alt="Three visualizers: Phractal in Blue, Alien in Orange and Yellow, and Crystal." src=".github/brand/three-visualizers-dark.webp" width="100%">
+  </picture></a>
 </p>
 
-### Creative Matter
+<h3><a name="what-im-making"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/title-making-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/title-making-light.webp">
+    <img alt="What I'm making" src=".github/brand/title-making-dark.webp" width="100%">
+  </picture>
+</h3>
 
-4K 60 fps visualizers, packs and stills, at [creativematter.curiocave.org](https://creativematter.curiocave.org).
+| | What it is | Where |
+|---|---|---|
+| **Creative Matter** | My shop: 4K visualizers, stream packs, voices, orbs and apps | [Visit the shop](https://creativematter.curiocave.org) |
+| **HIVE** | A studio of 18 apps. Draw, cut, mix, write, lay out and plan. Open source | [See the apps](https://github.com/eunoiaexpressions/curiocave-hive) |
+| **ORBI** | 31 voice orbs that idle, listen, think, get ready and speak | [Meet the orbs](https://github.com/eunoiaexpressions/ORBI-Showcase) |
+| **Vellure** | The engine behind my visuals. Music goes in, moving pictures come out | [See how it works](https://github.com/eunoiaexpressions/Vellure-Showcase) |
+| **AI Decoded** | A 118-page field guide to artificial intelligence in plain words | Coming soon |
 
 <p align="center">
-  <a href="https://creativematter.curiocave.org">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/still-1-phractal-blue-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/still-1-phractal-blue-light.png">
-    <img alt="Creative Matter visualizer: Phractal in Blue, 4K at 60 fps, in a gold stitched leather frame." src=".github/brand/still-1-phractal-blue-dark.png" width="32%">
-  </picture>
-  </a>
-  <a href="https://creativematter.curiocave.org">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/still-2-alien-orange-yellow-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/still-2-alien-orange-yellow-light.png">
-    <img alt="Creative Matter visualizer: Alien in Orange and Yellow, 4K at 60 fps, in a gold stitched leather frame." src=".github/brand/still-2-alien-orange-yellow-dark.png" width="32%">
-  </picture>
-  </a>
-  <a href="https://creativematter.curiocave.org">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/still-3-crystal-red-orange-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/still-3-crystal-red-orange-light.png">
-    <img alt="Creative Matter visualizer: Crystal in Red and Orange, 4K at 60 fps, in a gold stitched leather frame." src=".github/brand/still-3-crystal-red-orange-dark.png" width="32%">
-  </picture>
-  </a>
+  <a href="https://creativematter.curiocave.org"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-creative-matter-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-creative-matter-light.webp">
+    <img alt="Creative Matter, my shop." src=".github/brand/card-creative-matter-dark.webp" width="100%">
+  </picture></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/divider-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/divider-light.png">
-    <img alt="Section divider: a gold stitched seam on burgundy leather." src=".github/brand/divider-dark.png" width="100%">
-  </picture>
+  <a href="https://github.com/eunoiaexpressions/curiocave-hive"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-hive-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-hive-light.webp">
+    <img alt="HIVE, a studio of 18 apps." src=".github/brand/card-hive-dark.webp" width="49%">
+  </picture></a>
+  <a href="https://github.com/eunoiaexpressions/ORBI-Showcase"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-orbi-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-orbi-light.webp">
+    <img alt="ORBI, a face for your AI." src=".github/brand/card-orbi-dark.webp" width="49%">
+  </picture></a>
 </p>
-
-### Projects
 
 <p align="center">
-  <a href="https://github.com/eunoiaexpressions/HIVE">
+  <a href="https://github.com/eunoiaexpressions/Vellure-Showcase"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-vellure-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-vellure-light.webp">
+    <img alt="Vellure, the engine behind the visuals." src=".github/brand/card-vellure-dark.webp" width="49%">
+  </picture></a>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-hive-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-hive-light.png">
-    <img alt="HIVE: 18 creative and productivity apps that run in your browser." src=".github/brand/card-hive-dark.png" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-ai-decoded-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-ai-decoded-light.webp">
+    <img alt="AI Decoded, AI in plain words. Coming soon." src=".github/brand/card-ai-decoded-dark.webp" width="49%">
   </picture>
-  </a>
-  <a href="https://github.com/eunoiaexpressions/ORBI-Showcase">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-orbi-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-orbi-light.png">
-    <img alt="ORBI: transparent voice-reactive orbs for AI agents." src=".github/brand/card-orbi-dark.png" width="49%">
-  </picture>
-  </a>
 </p>
+
+<h3><a name="two-voices-both-mine"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/title-voices-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/title-voices-light.webp">
+    <img alt="Two voices, both mine" src=".github/brand/title-voices-dark.webp" width="100%">
+  </picture>
+</h3>
+
+Emma is warm and close. Ava is bright and quick. I made them from my own recordings, and you can use them through ElevenLabs to read your scripts or talk for your agents. [Hear them here](https://creativematter.curiocave.org/shop/voice/).
+
+<h3><a name="come-into-the-bear-cave"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/title-cave-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/title-cave-light.webp">
+    <img alt="Come into The Bear Cave" src=".github/brand/title-cave-dark.webp" width="100%">
+  </picture>
+</h3>
+
+The Bear Cave is my Patreon. Golden Paws is $20 a month and opens all 18 HIVE apps online for as long as you're a member. The online apps are coming soon. [See the tiers](https://www.patreon.com/c/jowynofficial/membership).
+
+## Say hello
+
+[help@curiocave.org](mailto:help@curiocave.org)
+
 <p align="center">
-  <a href="https://github.com/eunoiaexpressions/Vellure-Showcase">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-vellure-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-vellure-light.png">
-    <img alt="Vellure: a music-reactive generative visualizer engine." src=".github/brand/card-vellure-dark.png" width="49%">
-  </picture>
-  </a>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/card-ai-decoded-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/card-ai-decoded-light.png">
-    <img alt="AI, Decoded: a 118-page field guide. Coming soon." src=".github/brand/card-ai-decoded-dark.png" width="49%">
-  </picture>
+  <a href="https://curiocave.org"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/footer-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/footer-light.webp">
+    <img alt="CurioCave. Find it. Use it. Make it yours. By Jowyn." src=".github/brand/footer-dark.webp" width="100%">
+  </picture></a>
 </p>
-
-<p align="center"><sub>HIVE: one app, $20, one payment, yours for life. All 18 apps, $200, one payment, yours for life. <a href="https://www.patreon.com/c/jowynofficial/membership">Patreon</a>, $20 a month: online only, for as long as you're a member. AI, Decoded: coming soon.</sub></p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/divider-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/divider-light.png">
-    <img alt="Section divider: a gold stitched seam on burgundy leather." src=".github/brand/divider-dark.png" width="100%">
-  </picture>
-</p>
-
-<p align="center"><sub>by Jowyn · <a href="https://curiocave.org">CurioCave.org</a> · <a href="https://creativematter.curiocave.org">Creative Matter</a></sub></p>
