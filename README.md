@@ -21,9 +21,9 @@ Visuals that react to music. Voice orbs that give an AI a face. A studio of 18 c
 
 <p align="center">
   <a href="https://creativematter.curiocave.org"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/three-visualizers-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset=".github/brand/three-visualizers-light.webp">
-    <img alt="Three visualizers: Phractal in Blue, Alien in Orange and Yellow, and Crystal." src=".github/brand/three-visualizers-dark.webp" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/brand/best-visualizers-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset=".github/brand/best-visualizers-light.webp">
+    <img alt="Six visualizers: Mandelbulb, Bioform, Cathedral in Teal and Green, Stardust, Convergence in Orange, and Horizon in Indigo and Gold." src=".github/brand/best-visualizers-dark.webp" width="100%">
   </picture></a>
 </p>
 
